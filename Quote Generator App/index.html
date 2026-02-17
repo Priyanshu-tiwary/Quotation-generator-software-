@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Tourism Company - Package Quotes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+
+        <!-- Extra Header Additions -->
+<div class="header-background"></div>
+<b><img src="Triplano-logoSymbol-transparentBG.png" alt="Company Logo" class="company-logo"></b>
+<div class="header">
+  ...
+</div>
+
+
+        <div class="container">
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#form">Get Quote</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-primary text-white text-center py-5">
+        <div class="container">
+            <h1>Expirience The World, Your Way</h1>
+            <p>Discover top destinations with customized packages. Get instant quotes!</p>
+        </div>
+    </header>
+
+    <section id="destinations" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Top Tourist Destinations</h2>
+            <div class="row">
+                <!-- Destination 1: Goa -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                        <img src="Goa 2.jpg" class="card-img-top" alt="Goa">
+                        <div class="card-body">
+                            <h5 class="card-title">Goa</h5>
+                            <p class="card-text">Beaches, parties, and serenity.</p>
+                            <button class="btn btn-primary get-quote" data-destination="goa">Get Quote</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Destination 2: Kerala -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                        <img src="Kerala 1.jpg" class="card-img-top" alt="Kerala">
+                        <div class="card-body">
+                            <h5 class="card-title">Kerala</h5>
+                            <p class="card-text">Backwaters and hill stations.</p>
+                            <button class="btn btn-primary get-quote" data-destination="kerala">Get Quote</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Destination 3: Rajasthan -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                        <img src="rajasthan 1.jpeg" class="card-img-top" alt="Rajasthan">
+                        <div class="card-body">
+                            <h5 class="card-title">Rajasthan</h5>
+                            <p class="card-text">Fortresses and deserts.</p>
+                            <button class="btn btn-primary get-quote" data-destination="rajasthan">Get Quote</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Destination 4: Himachal -->
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                        <img src="Himachal_Pradesh 1.jpg" class="card-img-top" alt="Himachal">
+                        <div class="card-body">
+                            <h5 class="card-title">Himachal Pradesh</h5>
+                            <p class="card-text">Mountains and adventure.</p>
+                            <button class="btn btn-primary get-quote" data-destination="himachal">Get Quote</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="form" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Request a Package Quote</h2>
+            <form id="quoteForm" class="row g-3">
+                <div class="col-md-6">
+                    <label for="name" class="form-label">Full Name</label>
+                    <input type="text" class="form-control" id="name" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="phone" class="form-label">Phone</label>
+                    <input type="tel" class="form-control" id="phone" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="travelers" class="form-label">Number of Travelers</label>
+                    <input type="number" class="form-control" id="travelers" min="1" required>
+                </div>
+                <div class="col-12">
+                    <label for="destination" class="form-label">Preferred Destination</label>
+                    <select class="form-select" id="destination" required>
+                        <option value="">Select...</option>
+                        <option value="goa">Goa</option>
+                        <option value="kerala">Kerala</option>
+                        <option value="rajasthan">Rajasthan</option>
+                        <option value="himachal">Himachal Pradesh</option>
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label for="startDate" class="form-label">Start Date</label>
+                    <input type="date" class="form-control" id="startDate" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="duration" class="form-label">Duration (Days)</label>
+                    <select class="form-select" id="duration" required>
+                        <option value="">Select...</option>
+                        <option value="3">3 Days</option>
+                        <option value="5">5 Days</option>
+                        <option value="7">7 Days</option>
+                    </select>
+                </div>
+                <div class="col-12">
+                    <label for="preferences" class="form-label">Preferences (e.g., Budget, Activities)</label>
+                    <textarea class="form-control" id="preferences" rows="3" required></textarea>
+                </div>
+                <div class="col-12">
+                    <button type="submit" class="btn btn-primary">Generate Quote</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Quote Modal -->
+    <div class="modal fade" id="quoteModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle">Package Quote</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="quoteContent">
+                    <!-- Quote will be generated here by JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <div class="container">
+            <p>&copy; 2023 Your Tourism Company. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="Script.js"></script>
+</body>
+</html>
